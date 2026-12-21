@@ -1,5 +1,7 @@
 \# OfferLens
 
+Live demo: https://offerlens-fxhbl8dbbhanjyieunayvn.streamlit.app (try it with sample_offer_letter.pdf from this repo)
+
 
 
 An AI assistant that helps freshers in India understand their job offer letters.
